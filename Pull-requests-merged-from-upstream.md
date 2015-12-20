@@ -1,1 +1,0 @@
-https://github.com/mikedeboer/node-github/pull/274
