@@ -10,6 +10,7 @@
 * [#283](https://github.com/mikedeboer/node-github/pull/283)
 * [#284](https://github.com/mikedeboer/node-github/pull/284)
 * [#295](https://github.com/mikedeboer/node-github/pull/295)
+* [#298](https://github.com/mikedeboer/node-github/pull/298)
 
 ### Closed issues
 * [#300](https://github.com/mikedeboer/node-github/issues/300) closed by [#274](https://github.com/mikedeboer/node-github/pull/274)
