@@ -7,6 +7,7 @@
 * [#274](https://github.com/mikedeboer/node-github/pull/274)
 * [#275](https://github.com/mikedeboer/node-github/pull/275)
 * [#282](https://github.com/mikedeboer/node-github/pull/282)
+* [#283](https://github.com/mikedeboer/node-github/pull/283)
 
 ### Closed issues
 * [#300](https://github.com/mikedeboer/node-github/issues/300) closed by [#274](https://github.com/mikedeboer/node-github/pull/274)
