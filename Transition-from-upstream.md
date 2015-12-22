@@ -1,4 +1,5 @@
 ### Merged pull requests
+* [#121](https://github.com/mikedeboer/node-github/pull/121)
 * [#250](https://github.com/mikedeboer/node-github/pull/250)
 * [#252](https://github.com/mikedeboer/node-github/pull/252)
 * [#264](https://github.com/mikedeboer/node-github/pull/264)
