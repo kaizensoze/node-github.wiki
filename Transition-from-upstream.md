@@ -19,5 +19,4 @@
 ### Next steps
 * Revamp docs.
 * Update tests.
-* Get a better diff between official github api docs and codebase.
-* Determine what needs to be added/changed.
+* Determine what github api endpoints need to be added/changed.
