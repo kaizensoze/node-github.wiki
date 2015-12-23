@@ -10,6 +10,7 @@
 * [#282](https://github.com/mikedeboer/node-github/pull/282)
 * [#283](https://github.com/mikedeboer/node-github/pull/283)
 * [#284](https://github.com/mikedeboer/node-github/pull/284)
+* [#284](https://github.com/mikedeboer/node-github/pull/289)
 * [#295](https://github.com/mikedeboer/node-github/pull/295)
 * [#298](https://github.com/mikedeboer/node-github/pull/298)
 * [#301](https://github.com/mikedeboer/node-github/pull/301)
