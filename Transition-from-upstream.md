@@ -17,8 +17,3 @@
 
 ### Closed issues
 * [#300](https://github.com/mikedeboer/node-github/issues/300) closed by [#274](https://github.com/mikedeboer/node-github/pull/274)
-
-### Next steps
-* Revamp docs.
-* Update tests.
-* Determine what github api endpoints need to be added/changed.
